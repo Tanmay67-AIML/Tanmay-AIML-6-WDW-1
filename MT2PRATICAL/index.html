@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Room Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="card">
+  <h1>Hotel Room Booking</h1>
+  <form id="bookingForm" action="#" method="post">
+    <fieldset>
+      <legend>Guest Details</legend>
+      <div class="row">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="nameError">
+          <div class="error" id="nameError" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="emailError">
+          <div class="error" id="emailError" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="pin">PIN Code</label>
+          <input type="text" id="pin" name="pin" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" required aria-describedby="pinError">
+          <div class="error" id="pinError" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="guests">Number of Guests</label>
+          <input type="number" id="guests" name="guests" min="1" max="6" required aria-describedby="guestsError">
+          <div class="error" id="guestsError" aria-live="polite"></div>
+        </div>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Stay Details</legend>
+      <div class="row">
+        <div class="field">
+          <label for="checkin">Check-in Date</label>
+          <input type="date" id="checkin" name="checkin" required aria-describedby="checkinError">
+          <div class="error" id="checkinError" aria-live="polite"></div>
+        </div>
+        <div class="field">
+          <label for="checkout">Check-out Date</label>
+          <input type="date" id="checkout" name="checkout" required aria-describedby="checkoutError">
+          <div class="error" id="checkoutError" aria-live="polite"></div>
+        </div>
+        <div class="field" style="grid-column: 1 / -1;">
+          <label for="room">Room Type</label>
+          <select id="room" name="room" required aria-describedby="roomError">
+            <option value="">-- Select a room --</option>
+            <option value="standard">Standard</option>
+            <option value="deluxe">Deluxe</option>
+            <option value="suite">Suite</option>
+          </select>
+          <div class="error" id="roomError" aria-live="polite"></div>
+        </div>
+      </div>
+    </fieldset>
+
+    <div class="actions">
+      <button type="submit" id="bookBtn">Book Now</button>
+      <button type="button" id="resetBtn">Reset</button>
+    </div>
+    <div id="success" role="status" aria-live="polite"></div>
+  </form>
+</div>
+
+
+</body>
+</html>
