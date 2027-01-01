@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StarStream — Movies, Series &amp; Live Hubs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#cat-all" class="logo-text">
+            <i class="fa-solid fa-star"></i> STAR<span>STREAM</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#categories">Movies</a>
+            <a href="#hubs">Studios</a>
+            <a href="#trending">Trending</a>
+            <a href="#plans">Plans</a>
+        </nav>
+
+        <div class="nav-search">
+            <input type="text" placeholder="Search movies, actors, languages..." class="search-input">
+            <button class="search-btn" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+        <div class="nav-actions">
+            <a href="#trending" class="action-btn"><i class="fa-regular fa-bookmark"></i> Watchlist</a>
+            <a href="#plans" class="login-btn">Subscribe</a>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <span class="badge">STREAMING IN 4K DOLBY</span>
+                <h1>Night Shift</h1>
+                <p>An undercover intelligence officer races across Mumbai and Vienna to recover a corrupted satellite key before dawn.</p>
+                <div class="meta-strip">
+                    <span>2026</span>
+                    <span>•</span>
+                    <span>Hindi, Tamil, Telugu</span>
+                    <span>•</span>
+                    <span>U/A 16+</span>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#categories" class="btn-primary"><i class="fa-solid fa-play"></i> Watch Now</a>
+                    <a href="#hubs" class="btn-secondary">Explore Hubs</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="catalog-wrapper" id="categories">
+        <span id="cat-all" class="filter-anchor"></span>
+        <span id="cat-hindi" class="filter-anchor"></span>
+        <span id="cat-south" class="filter-anchor"></span>
+        <span id="cat-hollywood" class="filter-anchor"></span>
+        <span id="cat-thriller" class="filter-anchor"></span>
+        <span id="cat-drama" class="filter-anchor"></span>
+        <span id="cat-family" class="filter-anchor"></span>
+
+        <section class="genre-bar">
+            <a href="#cat-all" class="genre-pill default-active">All Movies</a>
+            <a href="#cat-hindi" class="genre-pill">Hindi Cinema</a>
+            <a href="#cat-south" class="genre-pill">South Indian</a>
+            <a href="#cat-hollywood" class="genre-pill">Hollywood</a>
+            <a href="#cat-thriller" class="genre-pill">Action &amp; Thriller</a>
+            <a href="#cat-drama" class="genre-pill">Drama</a>
+            <a href="#cat-family" class="genre-pill">Family &amp; Animation</a>
+        </section>
+
+        <main class="store-section" id="featured">
+            <div class="section-header">
+                <div>
+                    <p class="eyebrow">NOW STREAMING</p>
+                    <h2>Blockbusters &amp; Originals</h2>
+                </div>
+                <a href="#cat-all" class="view-all">Reset Filter</a>
+            </div>
+
+            <div class="movie-grid">
+                <article class="movie-card" data-category="hindi thriller">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=80" alt="Nightfall Express poster">
+                        <span class="pill-tag blue">4K</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Hindi • Action Thriller • 2h 22m</span>
+                        <h3>Nightfall Express</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" data-category="south thriller">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=80" alt="Agni Chakra poster">
+                        <span class="pill-tag">New</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Telugu / Hindi • Mythic Action</span>
+                        <h3>Agni Chakra</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" data-category="hollywood thriller">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=80" alt="Orbital Zero poster">
+                        <span class="pill-tag blue">IMAX</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">English • Sci-Fi Thriller • 2h 11m</span>
+                        <h3>Orbital Zero</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" data-category="hindi drama">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=80" alt="Banaras Letters poster">
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Hindi • Romantic Drama • 2h 04m</span>
+                        <h3>Banaras Letters</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" data-category="south drama">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=80" alt="Kaveri Verdict poster">
+                        <span class="pill-tag">Critics Pick</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Tamil • Courtroom Drama • 2h 18m</span>
+                        <h3>Kaveri Verdict</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" data-category="family hollywood">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=80" alt="Skyward Kids poster">
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Animation • Family • 1h 42m</span>
+                        <h3>Skyward Pals</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" data-category="hindi family">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=80" alt="Shaadi Express poster">
+                        <span class="pill-tag blue">HD</span>
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">Hindi • Comedy Family • 2h 09m</span>
+                        <h3>Shaadi Express</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" data-category="hollywood drama">
+                    <div class="card-media">
+                        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=80" alt="Harbor Fog poster">
+                    </div>
+                    <div class="card-body">
+                        <span class="meta-line">English • Mystery Drama • 1h 55m</span>
+                        <h3>Harbor Fog</h3>
+                        <a href="#plans" class="watch-btn"><i class="fa-solid fa-play"></i> Watch Movie</a>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </div>
+
+    <!-- Studio / Hub Row (Signature OTT Hub Pattern) -->
+    <section class="hubs-section" id="hubs">
+        <div class="section-header">
+            <div>
+                <p class="eyebrow">BRAND CHANNELS</p>
+                <h2>Featured Hubs</h2>
+            </div>
+        </div>
+        <div class="hub-grid">
+            <a href="#cat-hindi" class="hub-card"><strong>Star Studios</strong><span>Hindi theatricals</span></a>
+            <a href="#cat-south" class="hub-card"><strong>South Spotlight</strong><span>Tamil &amp; Telugu hits</span></a>
+            <a href="#cat-hollywood" class="hub-card"><strong>Cinema Vault</strong><span>Global blockbusters</span></a>
+            <a href="#cat-family" class="hub-card"><strong>Kids &amp; Family</strong><span>Dubbed &amp; animated</span></a>
+            <a href="#cat-thriller" class="hub-card"><strong>Jio Originals</strong><span>Edge-of-seat thrillers</span></a>
+        </div>
+    </section>
+
+    <!-- Horizontal Trending Strip -->
+    <section class="lookbook-section" id="trending">
+        <div class="section-header">
+            <div>
+                <p class="eyebrow">THIS WEEK</p>
+                <h2>Top 10 Movie Posters</h2>
+            </div>
+            <span class="hint">Scroll horizontally →</span>
+        </div>
+
+        <div class="lookbook-track">
+            <div class="look-tile">
+                <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" alt="Poster 1">
+                <div class="look-caption"><strong>#1 Surya: Shadow Protocol</strong><span>Hindi • Action</span></div>
+            </div>
+            <div class="look-tile">
+                <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80" alt="Poster 2">
+                <div class="look-caption"><strong>#2 Orbital Zero</strong><span>Sci-Fi • 4K</span></div>
+            </div>
+            <div class="look-tile">
+                <img src="https://images.unsplash.com/photo-1518709766631-a6a7f45921c3?auto=format&fit=crop&w=600&q=80" alt="Poster 3">
+                <div class="look-caption"><strong>#3 Agni Chakra</strong><span>Telugu • Thriller</span></div>
+            </div>
+            <div class="look-tile">
+                <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=600&q=80" alt="Poster 4">
+                <div class="look-caption"><strong>#4 Banaras Letters</strong><span>Drama • HD</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="offers-section" id="plans">
+        <div class="offers-box">
+            <div>
+                <span class="badge">AD-FREE &amp; 4K</span>
+                <h2>Plans starting at ₹149/month</h2>
+                <p>Multi-language audio tracks, offline downloads, and simultaneous screens.</p>
+            </div>
+            <a href="#cat-all" class="btn-primary">Browse Catalog</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <a href="#cat-all" class="logo-text"><i class="fa-solid fa-star"></i> STAR<span>STREAM</span></a>
+                <p class="footer-copy">Movies, regional cinema, and studio hubs in one place.</p>
+            </div>
+            <div>
+                <h4>Movies</h4>
+                <a href="#cat-hindi">Hindi</a>
+                <a href="#cat-south">South Indian</a>
+                <a href="#cat-hollywood">Hollywood</a>
+            </div>
+            <div>
+                <h4>Genres</h4>
+                <a href="#cat-thriller">Action &amp; Thriller</a>
+                <a href="#cat-drama">Drama</a>
+                <a href="#cat-family">Family</a>
+            </div>
+            <div>
+                <h4>Account</h4>
+                <a href="#plans">Subscription Plans</a>
+                <a href="#trending">Watchlist</a>
+                <a href="#hubs">Supported Devices</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2027 StarStream • HTML &amp; CSS Coursework Project</p>
+    </footer>
+
+</body>
+</html>
